@@ -37,6 +37,7 @@ These are apps that I use for development
 [selfcontrol](https://selfcontrolapp.com): Mac application to help you avoid distracting websites. Blocks websites system-wide across browsers and persists through restarts.  
 [AnkiSRS](https://apps.ankiweb.net): Application to help you remember and retain things. Uses [spaced repitition](https://en.wikipedia.org/wiki/Spaced_repetition)  
 [Microsoft OneNote](https://itunes.apple.com/us/app/microsoft-onenote/id784801555?mt=12): Great notetaking app from Microsoft. Recently added functionality to record audio while typing. Syncs audio to notes typed at same time.   
+[OATS](https://github.com/ariso-ai/oats): Open-source meeting-notes app for Apple Silicon Macs with live transcription, speaker labels, AI summaries, and an offline on-device mode.
 [Mendeley Desktop](https://www.mendeley.com): Citation manager for papers.  
 [Pocket](https://getpocket.com): A save-it-for-later service that helps you save articles and videos to read later.  
 [Todoist](https://todoist.com): a to-do list manager  
@@ -65,4 +66,3 @@ These are apps that I use for development
 [Alfred](https://www.alfredapp.com): in a pinch replacement for Spotlight but can also do so much more.  
 ### Paid
 [Duet](https://www.duetdisplay.com) ($10): turn your iPad into a second display
-
