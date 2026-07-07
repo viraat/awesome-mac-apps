@@ -15,6 +15,7 @@ These are apps that live in my menu bar
 [FlyCut](https://itunes.apple.com/us/app/flycut-clipboard-manager/id442160987?mt=12): Clipboard manager. Access copy-paste history using keyboard shorcuts.   
 [Magnet](http://magnet.crowdcafe.com): Window manager for mac.  
 [itsycal](https://www.mowglii.com/itsycal/): menubar calendar.  
+[OATS](https://github.com/ariso-ai/oats): Open-source menu bar meeting-notes app for Apple Silicon Macs with live transcription, speaker labels, AI summaries, and an offline on-device mode.
 [Tomato One](https://itunes.apple.com/us/app/tomato-one-free-focus-timer/id907364780?mt=12): Pomodoro timer for mac
 
 ### paid
