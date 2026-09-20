@@ -63,6 +63,7 @@ These are apps that I use for development
 
 ## Productivity
 [Alfred](https://www.alfredapp.com): in a pinch replacement for Spotlight but can also do so much more.  
+[Orkas](https://github.com/Orkas-AI/Orkas): Open-source, local-first desktop AI workforce with a Commander coordinating specialist agents through one chat. Model-provider usage may incur costs.
 ### Paid
 [Duet](https://www.duetdisplay.com) ($10): turn your iPad into a second display
 
