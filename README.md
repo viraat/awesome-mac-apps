@@ -63,6 +63,7 @@ These are apps that I use for development
 
 ## Productivity
 [Alfred](https://www.alfredapp.com): in a pinch replacement for Spotlight but can also do so much more.  
+[ReMynd](https://remyndai.com): macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.  
 ### Paid
 [Duet](https://www.duetdisplay.com) ($10): turn your iPad into a second display
 
