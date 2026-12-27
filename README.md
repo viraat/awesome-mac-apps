@@ -11,6 +11,7 @@ These are apps that live in my menu bar
 [Vanilla](http://vanilla.wolves.fm/r/B1ek8J0Wf): Freemium alternative to Bartender. Hide most of the menu bar items. Disclaimer: Link points to my referral. If you don't want to use my referral go to: http://matthewpalmer.net/vanilla/  
 [Stretchly](https://hovancik.net/stretchly/): A break time reminder app. Reminds you to take breaks and look away from your computer. Can be set to follow the 20/20 rule.  
 [Amphetamine](https://itunes.apple.com/us/app/amphetamine/id937984704?mt=12): Prevent your mac from going to sleep  
+[MacAwake](https://macawake.cc/): Keeps your Mac awake while long tasks run. Free open-lid wake timer; Pro adds closed-lid operation. Freemium  
 [JiTouch](http://www.jitouch.com): Enable gestures, multi-touch commands for Mac Trackpad. Must have just for the two-finger tap to switch tabs   
 [FlyCut](https://itunes.apple.com/us/app/flycut-clipboard-manager/id442160987?mt=12): Clipboard manager. Access copy-paste history using keyboard shorcuts.   
 [Magnet](http://magnet.crowdcafe.com): Window manager for mac.  
